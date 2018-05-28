@@ -1,1 +1,1 @@
-![](file:///Users/yuyang/Desktop/WechatIMG40.jpeg)
+![](http://chuantu.biz/t6/320/1527480229x1822614074.jpg)
